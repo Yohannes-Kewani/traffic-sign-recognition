@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+opencv-python
+jupyter
+albumentations
+tensorflow==2.16.1
+torch
+torchvision
+torchaudio
